@@ -1,0 +1,55 @@
+:root {
+    --primary-color: #0ea53c;
+    --primary-darker: #07531d;
+    --text-color: #ffffff;
+    --nama-color: #1f69d1;
+    --canvas-bg: rgba(125, 123, 123, 0.363);
+    --border-color: rgba(0, 0, 0, 0.162);
+}
+
+body {
+    text-align: center;
+    background-image: url(''); 
+    background-size: cover; 
+    background-repeat: no-repeat;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+canvas {
+    border: 2px solid var(--border-color);
+    background: var(--canvas-bg);
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 16px;
+    border-radius: 5px;
+    background: var(--primary-color);
+    color: var(--text-color);
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Transisi untuk hover */
+}
+
+button:hover,
+button:focus {
+    background: var(--primary-darker);
+    outline: none; /* Menghilangkan outline default saat fokus */
+}
+
+.info {
+    margin: 10px;
+}
+
+.nama {
+    color: var(--nama-color);
+}
+
+/* Media query untuk layar kecil */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+    button {
+        padding: 8px 12px;
+    }
+}
